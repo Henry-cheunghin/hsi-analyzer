@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01 05:21:20 (HKT)",
-  "base_date": "2026年12月31日 (星期四) 官方收市結算",
-  "target_trade_date": "下一個交易日（2027年1月1日 星期五）",
+  "updated_at": "2027-01-02 05:40:52 (HKT)",
+  "base_date": "2027年1月1日 (星期五) 官方收市結算",
+  "target_trade_date": "下一個交易日（2027年1月4日 星期一）",
   "spot_price": "22,773.48",
   "spot_price_num": 22773.48,
   "spot_change": "+49.67",
